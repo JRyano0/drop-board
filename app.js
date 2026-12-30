@@ -8,6 +8,8 @@
     ["Dragon's Hoard", "https://dragonshoard.ie/collections/magic-the-gathering", "Drogheda, online"],
     ["Underworld Gaming", "https://underworldgaming.ie/", "Tallaght"],
     ["Paper Dealer", "https://www.paperdealer.eu/collections/tcg-pre-orders", "Slovenia, ships across the EU"],
+    ["Games Island", "https://games-island.eu/", "Germany, check the shipping cost first"],
+    ["Bazaar of Magic", "https://www.bazaarofmagic.eu/en-WW", "Netherlands, shipping to Ireland can be dear"],
   ];
   const FLAVOUR = {
     secret_lair: ["The queue remembers who came early.", "Some doors open only once, and never for long.", "Whisper the hour, not the price."],
