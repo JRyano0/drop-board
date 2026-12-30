@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-30T00:29:52Z",
- "daily": "",
+ "daily": "2026-12-30",
  "drops": [
   {
    "id": "my-arrakis,-my-superdrop2026-11-30",
@@ -239,6 +239,10 @@
   "zhalfir-2027-09-30:new",
   "my-arrakis,-my-superdrop2026-11-30:new",
   "secret-lair-x-mschf:-the-zeta-set2026-12-09:new",
-  "marvel:-doomsdrop2026-12-16:new"
+  "marvel:-doomsdrop2026-12-16:new",
+  "nauctis-the-sunken-realm-prerelease-2027-01-29:new"
+ ],
+ "mail": [
+  "80e05d5a9aa66c6f"
  ]
 }
