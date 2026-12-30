@@ -89,7 +89,8 @@ def check(data):
     lair = [post for post in fresh if "/mtgsecretlair.com/" in post["url"]]
     data["posts"] = (lair[::-1] + data["posts"])[:8]
     cutoff = now() - timedelta(days=45)
-    data["drops"] = [d for d in data["drops"] if read_time(d.get("end") or d["start"]) > cutoff]
+    kept = [d for d in data["drops"] if read_time(d.get("end") or d["start"]) > cutoff]
+    pruned, data["drops"] = len(kept) < len(data["drops"]), kept
 
     print(f"NEW POSTS: {len(fresh)}")
     for post in fresh:
@@ -103,9 +104,8 @@ def check(data):
     if daily:
         data["daily"] = str(irish.date())
     print("DAILY SEARCH DUE:", "yes" if daily else "no")
-    if fresh or daily or now() - read_time(data["checked"]) > 6 * HOUR:
+    if fresh or daily or pruned or now() - read_time(data["checked"]) > 6 * HOUR:
         data["publish"] = True
-    data["checked"] = write_time(now())
 
 
 def mail(data, ids):
@@ -225,7 +225,10 @@ def send(data):
             print("Queued for" if later else "Sent", f"{later.astimezone(IRISH):%H:%M}:" if later else "now:", title)
     data["sent"] = data["sent"][-400:]
     data.pop("justSent", None)
-    print("PUBLISH:", "yes" if data.pop("publish", False) else "no")
+    publish = data.pop("publish", False)
+    if publish:  # a quiet run leaves data.json exactly as it was, so there is nothing to commit
+        data["checked"] = write_time(now())
+    print("PUBLISH:", "yes" if publish else "no")
     if failed:
         print(f"BACKUP NEEDED: ntfy did not take {failed} alerts. Put them in your final message.")
 

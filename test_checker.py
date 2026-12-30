@@ -143,3 +143,24 @@ def test_old_drops_are_not_emailed_when_email_is_first_switched_on(run, capsys):
     data.pop("mailed", None)
     run(data, datetime(2026, 12, 30, 9, 10, tzinfo=UTC))
     assert "EMAIL NEEDED" not in capsys.readouterr().out
+
+
+def test_a_quiet_run_leaves_the_file_untouched(monkeypatch, tmp_path, capsys):
+    path = tmp_path / "data.json"
+    data = json.loads((PAGE / "data.json").read_text(encoding="utf-8"))
+    last = checker.read_time(data["checked"])
+    before = json.dumps(data | {"daily": str((last + timedelta(hours=1)).date())}, ensure_ascii=False, indent=1)
+    monkeypatch.setenv("NTFY_TOPIC", "test")
+    monkeypatch.setattr(checker, "ACCOUNTS", ())
+    monkeypatch.setattr(checker, "push", lambda *a: None)
+
+    def hour(hours):
+        path.write_text(before, encoding="utf-8")
+        monkeypatch.setattr(checker, "now", lambda: last + timedelta(hours=hours))
+        for command in ("check", "send"):
+            monkeypatch.setattr(checker.sys, "argv", ["checker.py", command, str(path)])
+            checker.main()
+        return capsys.readouterr().out
+
+    assert "PUBLISH: no" in hour(1) and path.read_text(encoding="utf-8") == before
+    assert "PUBLISH: yes" in hour(7) and json.loads(path.read_text(encoding="utf-8"))["checked"] == checker.write_time(last + timedelta(hours=7))
