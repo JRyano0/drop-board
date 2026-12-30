@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drop Board</title>
+<meta name="description" content="Upcoming Magic: The Gathering drops, in Irish time.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Drop Board">
+<meta property="og:description" content="Upcoming Magic: The Gathering drops, in Irish time.">
+<meta property="og:image" content="https://jryano0.github.io/drop-board/preview.jpg">
+<meta property="og:url" content="https://jryano0.github.io/drop-board/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="board.css">
+</head>
+<body class="home">
+<header class="top"><a class="brand" href="#all">Drop Board</a></header>
+<main>
+  <section id="hero" class="hero secret_lair">
+    <div class="scene"><img id="scene" src="land/secret_lair-hero.svg" alt=""></div>
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <p class="hero-kind" id="hero-kind"></p>
+      <h1 id="hero-title">Drop Board</h1>
+      <p class="hero-when" id="hero-when">Loading the next drops</p>
+      <div class="countdown" id="countdown" hidden>
+        <div class="counter"><b>0</b><span>days</span></div><div class="counter"><b>0</b><span>hours</span></div>
+        <div class="counter"><b>0</b><span>minutes</span></div><div class="counter"><b>0</b><span>seconds</span></div>
+      </div>
+    </div>
+  </section>
+  <p class="late" id="late" hidden>This board has not been updated for a while, so newer drops may be missing. Check the Secret Lair store too.</p>
+  <nav class="colours" id="colours" aria-label="Show"></nav>
+  <section id="open" hidden><h2>On the battlefield <small>open now</small></h2><ul class="cards" id="open-cards"></ul></section>
+  <section><h2>Suspended <small>coming up</small></h2><ul class="cards" id="coming-cards"></ul></section>
+  <section id="past" hidden><details><summary><h2>Graveyard <small id="past-count"></small></h2></summary><ul class="cards" id="past-cards"></ul></details></section>
+  <div class="scrolls">
+    <section class="wide" id="scry" hidden><h2>Scry <small>latest official posts</small></h2><ul class="posts" id="posts"></ul></section>
+    <section><h2>Trade <small>shops to check</small></h2><ul class="shops" id="shops"></ul><p class="aside">Links only. The board does not track stock or prices.</p></section>
+    <section><h2>Mana sources <small>where dates come from</small></h2>
+      <ul class="shops">
+        <li><a href="https://bsky.app/profile/mtgsecretlair.com" rel="noopener">Secret Lair's official Bluesky</a> <span>Checked every hour</span></li>
+        <li><a href="https://secretlair.wizards.com/eu/en" rel="noopener">Secret Lair's official emails</a> <span>Checked every hour</span></li>
+        <li><a href="https://bsky.app/profile/magic.wizards.com" rel="noopener">Magic's official Bluesky</a> <span>Checked every hour</span></li>
+        <li><a href="https://magic.wizards.com/en/news/announcements/everything-announced-for-the-magic-multiverse-in-2027" rel="noopener">Wizards' announcements</a> <span>Searched once a day</span></li>
+      </ul><p class="aside" id="checked"></p></section>
+  </div>
+</main>
+<footer>
+  <p>Dates come from Wizards' own posts and announcements. Always check the linked page before you buy. The landscapes are drawn for this site.</p>
+  <p>Drop Board is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

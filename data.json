@@ -1,0 +1,232 @@
+{
+ "checked": "2026-12-30T00:29:52Z",
+ "daily": "",
+ "drops": [
+  {
+   "id": "my-arrakis,-my-superdrop2026-11-30",
+   "timeKnown": true,
+   "title": "My Arrakis, My Superdrop",
+   "type": "secret_lair",
+   "start": "2026-11-30T17:00:00Z",
+   "end": null,
+   "allDay": false,
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n3k7fqim5v2x"
+  },
+  {
+   "id": "secret-lair-x-mschf:-the-zeta-set2026-12-09",
+   "timeKnown": true,
+   "title": "Secret Lair x MSCHF: The Zeta Set",
+   "type": "secret_lair",
+   "start": "2026-12-09T17:00:00Z",
+   "end": "2026-12-10T17:00:00Z",
+   "allDay": false,
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n4autbvbj52h"
+  },
+  {
+   "id": "marvel:-doomsdrop2026-12-16",
+   "timeKnown": true,
+   "title": "Marvel: Doomsdrop",
+   "type": "secret_lair",
+   "start": "2026-12-16T17:00:00Z",
+   "end": null,
+   "allDay": false,
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n4sguguwmh24"
+  },
+  {
+   "id": "nauctis-the-sunken-realm-prerelease-2027-01-29",
+   "timeKnown": true,
+   "title": "Nauctis: The Sunken Realm prerelease",
+   "type": "event",
+   "start": "2027-01-29T00:00:00Z",
+   "allDay": true,
+   "url": "https://wpn.wizards.com/en/news/nauctis-the-sunken-realm-dates-and-details",
+   "notes": "Runs until 4 February in local game stores. Book with your store.",
+   "buy": []
+  },
+  {
+   "id": "nauctis-the-sunken-realm-2027-02-05",
+   "timeKnown": true,
+   "title": "Nauctis: The Sunken Realm",
+   "type": "sealed",
+   "start": "2027-02-05T00:00:00Z",
+   "allDay": true,
+   "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm",
+   "notes": "",
+   "buy": [
+    [
+     "Candy Cards",
+     "https://candycards.eu/category/magic/pre-orders-magic/"
+    ],
+    [
+     "Paper Dealer",
+     "https://www.paperdealer.eu/collections/tcg-pre-orders"
+    ],
+    [
+     "Phoenix TCG",
+     "https://phoenixtcg.eu/"
+    ],
+    [
+     "Secret Lair Bundle at Smyths Ireland",
+     "https://www.smythstoys.com/ie/en-ie/toys/action-figures-and-playsets/magic-the-gathering/magic-the-gathering-trading-card-game-mtg-nauctis-the-sunken-realm-secret-lair-bundle/p/266081"
+    ]
+   ]
+  },
+  {
+   "id": "nauctis-commander-decks-2027-02-05",
+   "timeKnown": true,
+   "title": "Nauctis Commander Decks",
+   "type": "sealed",
+   "start": "2027-02-05T00:00:00Z",
+   "allDay": true,
+   "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm",
+   "notes": "Merfolk Regiment, Terrors of the Abyss, Blood in the Water and Seal the Deal.",
+   "buy": [
+    [
+     "Seal the Deal deck at Paper Dealer",
+     "https://www.paperdealer.eu/products/mtg-nauctis-the-sunken-realm-seal-the-deal-commander-deck-english"
+    ],
+    [
+     "Paper Dealer",
+     "https://www.paperdealer.eu/collections/tcg-pre-orders"
+    ],
+    [
+     "Candy Cards",
+     "https://candycards.eu/category/magic/pre-orders-magic/"
+    ]
+   ]
+  },
+  {
+   "id": "marvel-darkhold-destiny-prerelease-2027-04-01",
+   "timeKnown": true,
+   "title": "Marvel: Darkhold Destiny prerelease",
+   "type": "event",
+   "start": "2027-04-01T23:00:00Z",
+   "allDay": true,
+   "url": "https://wpn.wizards.com/en/news/marvel-darkhold-destiny-dates-and-details",
+   "notes": "Runs until 8 April in local game stores. Book with your store.",
+   "buy": []
+  },
+  {
+   "id": "marvel-darkhold-destiny-2027-04-08",
+   "timeKnown": true,
+   "title": "Marvel: Darkhold Destiny",
+   "type": "sealed",
+   "start": "2027-04-08T23:00:00Z",
+   "allDay": true,
+   "url": "https://magic.wizards.com/en/news/announcements/marvel-darkhold-destiny-emerges-april-2027",
+   "notes": "",
+   "buy": [
+    [
+     "Paper Dealer",
+     "https://www.paperdealer.eu/collections/tcg-pre-orders"
+    ],
+    [
+     "Phoenix TCG",
+     "https://phoenixtcg.eu/"
+    ],
+    [
+     "Smyths Toys Ireland",
+     "https://www.smythstoys.com/ie/en-ie/toys/action-figures-and-playsets/magic-the-gathering/c/SM06010110"
+    ]
+   ]
+  },
+  {
+   "id": "darkhold-destiny-commander-decks-2027-04-08",
+   "timeKnown": true,
+   "title": "Darkhold Destiny Commander Decks",
+   "type": "sealed",
+   "start": "2027-04-08T23:00:00Z",
+   "allDay": true,
+   "url": "https://wpn.wizards.com/en/news/marvel-darkhold-destiny-dates-and-details",
+   "notes": "Strange Academy, Gods of Asgard, Lords of Hel and Midnight Sons.",
+   "buy": [
+    [
+     "Smyths Toys Ireland",
+     "https://www.smythstoys.com/ie/en-ie/toys/action-figures-and-playsets/magic-the-gathering/c/SM06010110"
+    ],
+    [
+     "Paper Dealer",
+     "https://www.paperdealer.eu/collections/tcg-pre-orders"
+    ]
+   ]
+  },
+  {
+   "id": "kamigawa-titanbreach-2027-06-03",
+   "timeKnown": true,
+   "title": "Kamigawa: Titanbreach",
+   "type": "sealed",
+   "start": "2027-06-03T23:00:00Z",
+   "allDay": true,
+   "url": "https://magic.wizards.com/en/products/kamigawa-titanbreach",
+   "notes": "",
+   "buy": []
+  },
+  {
+   "id": "zhalfir-2027-09-30",
+   "timeKnown": true,
+   "title": "Zhalfir",
+   "type": "sealed",
+   "start": "2027-09-30T23:00:00Z",
+   "allDay": true,
+   "url": "https://magic.wizards.com/en/products/zhalfir",
+   "notes": "",
+   "buy": []
+  }
+ ],
+ "posts": [
+  {
+   "at": "2026-12-24T17:00:05Z",
+   "text": "Art you know, art you’ve never seen, and art that brought us together beyond the frame.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n5gklstgbo23"
+  },
+  {
+   "at": "2026-12-16T17:00:06Z",
+   "text": "Let it be known: the world has been granted the opportunity to admire his greatness in Doomsdrop.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n4sguguwmh24"
+  },
+  {
+   "at": "2026-12-14T18:15:05Z",
+   "text": "Every throne has its purpose.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n4nk4peeya2u"
+  },
+  {
+   "at": "2026-12-09T17:22:03Z",
+   "text": "Secret Lair x MSCHF: The Zeta Set is available now.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n4autbvbj52h"
+  },
+  {
+   "at": "2026-12-01T17:00:05Z",
+   "text": "Some thrones are earned, others—taken.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n3mpumds6s2m"
+  },
+  {
+   "at": "2026-11-30T17:00:07Z",
+   "text": "Every House has a claim, every prophecy has an interpretation, and the desert has the final word.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n3k7fqim5v2x"
+  },
+  {
+   "at": "2026-11-29T09:00:03Z",
+   "text": "Rise of the Polygons | Extra Life 2026 wraps up tomorrow!",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n3gu4g37bk2v"
+  },
+  {
+   "at": "2026-11-23T17:01:17Z",
+   "text": "Meet the artists featured at the Secret Lair Art Gallery.",
+   "url": "https://bsky.app/profile/mtgsecretlair.com/post/3n2ym7de3oc2p"
+  }
+ ],
+ "seen": [],
+ "sent": [
+  "nauctis-the-sunken-realm-2027-02-05:new",
+  "nauctis-commander-decks-2027-02-05:new",
+  "marvel-darkhold-destiny-prerelease-2027-04-01:new",
+  "marvel-darkhold-destiny-2027-04-08:new",
+  "darkhold-destiny-commander-decks-2027-04-08:new",
+  "kamigawa-titanbreach-2027-06-03:new",
+  "zhalfir-2027-09-30:new",
+  "my-arrakis,-my-superdrop2026-11-30:new",
+  "secret-lair-x-mschf:-the-zeta-set2026-12-09:new",
+  "marvel:-doomsdrop2026-12-16:new",
+  "nauctis-the-sunken-realm-prerelease-2027-01-29:new"
+ ]
+}
